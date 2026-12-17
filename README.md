@@ -6,6 +6,8 @@
 
 You can be **Gen Z** and Titanium. **Gen Alpha** and Titanium. **Millennial** and Titanium. It ain't about acting like you're better than your peers—it's just letting folks know you don't let the internet do your thinking for you.
 
+![Gen Titanium Meme](image.png)
+
 ---
 
 ## 📋 Table of Contents
